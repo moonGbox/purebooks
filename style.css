@@ -1,0 +1,141 @@
+/* PureBooks – helles Design in den Farben des App-Icons (Rosa #E6839C, Beere-Braun als Text). */
+:root {
+  --accent: #d9677f;
+  --accent-strong: #b44b63;
+  --accent-soft: #fbe8ec;
+  --accent-line: #f1c9d2;
+  --bg: #fff8f6;
+  --surface: #ffffff;
+  --text: #4a2630;
+  --text-soft: #7a5560;
+  --text-faint: #a48690;
+  --line: #f2e2e3;
+  --sage: #e6efe4; --sage-ink: #5d7a58;
+  --peach: #fbe9de; --peach-ink: #a8633d;
+  --lavender: #eee8f6; --lavender-ink: #7a68a6;
+  --butter: #f8f0d8; --butter-ink: #94782f;
+  --sky: #e4eef7; --sky-ink: #52708f;
+  --rose: #fbe3e8; --rose-ink: #a14b5f;
+}
+* { box-sizing: border-box }
+html { color-scheme: light; scroll-behavior: smooth }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.7 ui-rounded, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif }
+a { color: var(--accent-strong); text-decoration: none }
+a:hover { color: var(--text) }
+.wrap { width: min(1100px, calc(100% - 48px)); margin: auto }
+
+header { border-bottom: 1px solid var(--line); background: #fff8f6e6; backdrop-filter: blur(18px); position: sticky; top: 0; z-index: 10 }
+.nav { display: flex; justify-content: space-between; align-items: center; min-height: 74px; gap: 24px }
+.logo { display: flex; align-items: center; gap: 12px; font-weight: 750; font-size: 20px; color: var(--text); letter-spacing: -.5px }
+.logo img { border-radius: 9px; object-fit: cover }
+.links { display: flex; gap: 28px }
+.links a { color: var(--text-soft); font-size: 14px }
+.links a[aria-current], .links a:hover { color: var(--accent-strong) }
+.links { align-items: center }
+.lang { display: inline-flex; border: 1px solid var(--accent-line); border-radius: 50px; overflow: hidden; margin-left: 4px }
+.lang a { font-size: 12px; font-weight: 650; padding: 3px 10px; color: var(--text-soft) }
+.lang a[aria-current] { background: var(--accent); color: #fff }
+.lang a:not([aria-current]):hover { background: var(--accent-soft) }
+
+.hero { padding: 96px 0 88px; display: grid; grid-template-columns: 1.6fr 1fr; align-items: center; gap: 24px; background: radial-gradient(circle at 80% 48%, #e6839c33, transparent 38%) }
+.hero h1, h1 { font-size: clamp(42px, 5.3vw, 72px); letter-spacing: -3px; line-height: 1.08; margin: 24px 0 }
+.hero em { font-style: normal; color: var(--accent) }
+.lead { font-size: 19px; max-width: 650px; line-height: 1.7; color: var(--text-soft) }
+.pill { display: inline-flex; align-items: center; gap: 9px; border: 1px solid var(--accent-line); background: var(--accent-soft); color: var(--accent-strong); border-radius: 50px; padding: 6px 15px; font-size: 12px; font-weight: 650; letter-spacing: .25px }
+.dot { background: var(--accent); border-radius: 50%; width: 7px; height: 7px }
+.actions { display: flex; flex-wrap: wrap; gap: 14px; margin: 30px 0 14px }
+.primary, .secondary, .button { display: inline-flex; align-items: center; justify-content: center; gap: 12px; border-radius: 11px; padding: 12px 20px; font-weight: 700; font-size: 14px }
+.primary, .button { color: #fff; background: var(--accent) }
+.primary:hover, .button:hover { color: #fff; background: var(--accent-strong) }
+.secondary { border: 1px solid var(--accent-line); color: var(--text); background: var(--surface) }
+.tiny, .muted { font-size: 13px; color: var(--text-faint) }
+.hero-icon { text-align: center }
+.hero-icon img { width: min(100%, 300px); height: auto; border-radius: 22%; filter: drop-shadow(0 24px 50px #b44b6355) }
+
+.showcase { background: var(--surface); border: 1px solid var(--line); border-radius: 22px; overflow: hidden; margin-bottom: 28px; box-shadow: 0 10px 40px #4a263010 }
+.showcase-top { padding: 24px 30px; display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap }
+.pill.subtle { background: var(--accent-soft) }
+
+.features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 24px 0 70px }
+.feature, .card { border: 1px solid var(--line); background: var(--surface); border-radius: 17px; padding: 26px }
+.feature h2, .card h2 { font-size: 19px; letter-spacing: -.5px; margin: 12px 0 8px }
+.feature p, .card p { color: var(--text-soft); margin-bottom: 0 }
+.symbol { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 13px; background: var(--sky); color: var(--sky-ink) }
+.symbol svg { width: 22px; height: 22px; display: block }
+.symbol.sparkle { background: var(--lavender); color: var(--lavender-ink) }
+.symbol.green { background: var(--sage); color: var(--sage-ink) }
+.symbol.peach { background: var(--peach); color: var(--peach-ink) }
+.symbol.butter { background: var(--butter); color: var(--butter-ink) }
+.symbol.rose { background: var(--rose); color: var(--rose-ink) }
+
+.contact { display: flex; justify-content: space-between; align-items: center; gap: 25px; padding: 32px 35px; border: 1px solid var(--accent-line); border-radius: 20px; background: linear-gradient(100deg, var(--accent-soft), var(--surface)); margin-bottom: 90px }
+.contact h2 { font-size: 25px; margin: 5px 0 }
+.contact p { color: var(--text-soft); margin: 0 }
+.eyebrow { color: var(--accent-strong); font-size: 12px; letter-spacing: 1.5px; font-weight: 750; text-transform: uppercase }
+.card { margin: 20px 0 }
+.card h2 { font-size: 21px }
+main.wrap > h1 { font-size: clamp(38px, 5vw, 58px) }
+main.wrap > .eyebrow { margin-top: 74px }
+main.wrap > .lead { margin-bottom: 42px }
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px }
+.note { border: 1px solid #e6d7b8; background: var(--butter); border-radius: 15px; padding: 22px; margin: 25px 0 60px; color: #6b5622 }
+footer { border-top: 1px solid var(--line); color: var(--text-faint) }
+.foot, footer .wrap { display: flex; justify-content: space-between; gap: 20px; padding-top: 26px; padding-bottom: 32px }
+footer a { color: var(--text-soft) }
+
+/* "Everything stays on your Mac" */
+.local-claim { display: flex; gap: 14px; align-items: center; max-width: 650px; margin: 22px 0 0; padding: 14px 16px; border: 1px solid var(--accent-line); background: var(--accent-soft); border-radius: 14px; color: var(--text); font-size: 15px; line-height: 1.55 }
+.local-claim svg { flex: none; width: 30px; height: 30px; color: var(--accent-strong) }
+.local { margin: 8px 0 28px; padding: 40px; border-radius: 22px; background: linear-gradient(135deg, var(--accent-soft), var(--surface) 70%); border: 1px solid var(--accent-line) }
+.local-head { max-width: 720px; margin-bottom: 26px }
+.local-head h2 { font-size: clamp(28px, 3.6vw, 40px); letter-spacing: -1.4px; line-height: 1.15; margin: 8px 0 10px }
+.local-head p:last-child { color: var(--text-soft); margin: 0; font-size: 17px }
+.local-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px }
+.local-grid article { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 20px }
+.local-grid .symbol { background: var(--accent-soft); color: var(--accent-strong) }
+.local-grid h3 { font-size: 17px; letter-spacing: -.3px; margin: 12px 0 6px }
+.local-grid p { color: var(--text-soft); font-size: 14px; line-height: 1.55; margin: 0 }
+@media (max-width: 950px) { .local-grid { grid-template-columns: repeat(2, 1fr) } }
+@media (max-width: 600px) { .local { padding: 26px 20px } .local-grid { grid-template-columns: 1fr } }
+
+/* Horizontally scrollable screenshot carousel */
+.carousel-controls { display: flex; gap: 9px; margin-left: auto }
+.carousel-arrow { display: grid; place-items: center; padding: 0; background: var(--surface); color: var(--accent-strong); border: 1px solid var(--accent-line); border-radius: 50%; width: 38px; height: 38px; cursor: pointer; transition: background .15s, border-color .15s }
+.carousel-arrow:hover { background: var(--accent-soft); border-color: var(--accent) }
+.carousel-arrow:focus-visible, .screenshot-track:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px }
+.screenshot-track { display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 28px; padding: 4px 28px 20px; overscroll-behavior-inline: contain; -webkit-overflow-scrolling: touch; scrollbar-color: var(--accent-line) transparent; scrollbar-width: thin }
+.screenshot-card { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; margin: 0 }
+.screenshot-card a { display: block; background: var(--bg); line-height: 0 }
+.screenshot-card img { width: 100%; height: auto; display: block; aspect-ratio: 1320/2868; object-fit: cover }
+.screenshot-card figcaption { display: flex; flex-direction: column; gap: 3px; padding: 12px 15px 15px }
+.screenshot-card strong { font-size: 14px; letter-spacing: -.2px; color: var(--text) }
+.screenshot-card span { font-size: 12px; color: var(--text-soft); line-height: 1.4 }
+.scroll-hint { font-size: 12px; color: var(--text-faint); margin: 0; padding: 0 30px 21px }
+
+/* iPhone/iPad Safari: always lay cards out horizontally */
+#purebooks-screenshots { display: grid !important; grid-auto-flow: column !important; grid-template-columns: none !important; grid-auto-columns: 260px !important; overflow-x: auto !important; overflow-y: hidden !important }
+#purebooks-screenshots > .screenshot-card { scroll-snap-align: start }
+
+@media (max-width: 750px) {
+  .wrap { width: min(100% - 32px, 1100px) }
+  .nav { flex-wrap: wrap; padding: 12px 0 }
+  .links { gap: 18px }
+  .hero { padding: 54px 0; grid-template-columns: 1fr }
+  .hero-icon { order: -1; text-align: left }
+  .hero-icon img { width: 130px }
+  .hero h1, h1 { letter-spacing: -2px }
+  .features, .grid { grid-template-columns: 1fr }
+  .contact { flex-direction: column; align-items: start }
+  .showcase-top { flex-direction: column; align-items: start; padding: 20px 18px }
+  .carousel-controls { margin-left: 0 }
+  .screenshot-track { padding-left: 18px; padding-right: 18px; gap: 12px; scroll-padding-inline: 18px }
+  .scroll-hint { padding-left: 18px }
+  .foot { flex-wrap: wrap }
+}
+@media (max-width: 650px) {
+  #purebooks-screenshots { grid-auto-columns: 64vw !important }
+  #purebooks-screenshots > .screenshot-card { width: 64vw !important }
+}
+
+.badge-soon { display: inline-flex; align-items: center; gap: 10px; border-radius: 11px; padding: 12px 20px; font-weight: 700; font-size: 14px; background: var(--text); color: #fff }
+.legal p { margin: 0 0 10px }
